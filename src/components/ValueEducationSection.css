@@ -1,0 +1,84 @@
+.value-education-section {
+  padding: 60px 40px;
+  background-color: #f8f9fa;
+  text-align: center;
+}
+
+.value-education-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.value-education-title {
+  font-family: "Alata", Sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 30px;
+  line-height: 1.2;
+}
+
+.value-education-description {
+  font-family: "Poppins", Sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+  color: #666;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .value-education-section {
+    padding: 50px 30px;
+  }
+
+  .value-education-title {
+    font-size: 32px;
+  }
+
+  .value-education-description {
+    font-size: 17px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .value-education-section {
+    padding: 40px 20px;
+  }
+
+  .value-education-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .value-education-description {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .value-education-section {
+    padding: 30px 15px;
+  }
+
+  .value-education-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .value-education-description {
+    font-size: 15px;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+

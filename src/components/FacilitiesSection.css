@@ -1,0 +1,85 @@
+/* Fonts already imported globally */
+
+.facilities-wrapper {
+    padding: 80px 12%;
+    background-color: #ffffff;
+  }
+  
+  /* Two-column layout, same feel as reference */
+  .facility-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* gap: 60px; */
+    margin-bottom: 80px;
+  }
+  
+  .facility-row--reverse {
+    flex-direction: row-reverse;
+  }
+  
+  /* Text block */
+  .facility-text-wrapper {
+    flex: 1;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .facility-heading {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 25px;          /* from WhatFont */
+    line-height: 25px;
+    color: rgb(51, 181, 112); /* same green */
+    margin-bottom: 20px;
+  }
+  
+  .facility-text {
+    font-size: 16px;          /* from WhatFont */
+    line-height: 25px;
+    color: rgb(28, 30, 31);   /* body text color */
+    margin-bottom: 10px;
+  }
+  
+  /* Image block */
+  .facility-image-wrapper {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .facility-image {
+    width: 100%;
+    max-width: 480px;
+    border-radius: 24px;      /* smooth rounded corners like screenshot */
+    display: block;
+    object-fit: cover;
+  }
+  
+  /* Responsive behaviour */
+  @media (max-width: 992px) {
+    .facility-row,
+    .facility-row--reverse {
+      flex-direction: column;
+      gap: 30px;
+    }
+  
+    .facility-image {
+      max-width: 100%;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .facilities-wrapper {
+      padding: 50px 5%;
+    }
+  
+    .facility-heading {
+      font-size: 22px;
+    }
+  
+    .facility-text {
+      font-size: 15px;
+      line-height: 24px;
+    }
+  }
+  

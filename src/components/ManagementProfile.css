@@ -1,0 +1,119 @@
+/* ManagementProfile.css
+   Fonts: Poppins for headings, Alata for body (Alata 400 16px/28px)
+*/
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Poppins:wght@400;600;700&display=swap');
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+.mp-section { padding: 44px 0; background: #fff; }
+.mp-inner {
+  display: grid;
+  grid-template-columns: 1fr 420px; /* content left, image right */
+  gap: 36px;
+  align-items: start;
+}
+
+/* columns */
+.mp-col { box-sizing: border-box; }
+
+/* content column */
+.mp-col--content { order: 1; }
+.mp-content { padding: 6px 8px; }
+
+/* headings (Poppins) */
+.mp-name {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 28px;
+  color: #f2892b; /* orange accent */
+  margin: 6px 0 8px;
+}
+.mp-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-size: 22px;
+  margin: 0 0 10px;
+  color: #111;
+}
+.mp-roles {
+  font-family: "Poppins", sans-serif;
+  color: #29b36a;
+  font-weight: 600;
+  margin-bottom: 18px;
+  line-height: 1.5;
+}
+
+/* contacts row */
+.mp-contacts { display:flex; gap: 28px; margin-bottom: 20px; flex-wrap:wrap; }
+.mp-contact-item { display:flex; align-items:center; gap:10px; }
+.mp-contact-icon { color:#29b36a; font-size:18px; }
+.mp-contact-text {
+  font-family: "Alata", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px; /* exact Alata style */
+  color: #111;
+}
+
+/* list */
+.mp-list { list-style: none; margin: 0; padding: 0; }
+.mp-list-item {
+  display:flex;
+  gap: 14px;
+  align-items:flex-start;
+  margin-bottom: 14px;
+}
+.mp-list-icon {
+  color: #29b36a;
+  font-size: 18px;
+  margin-top: 4px; /* aligns icon with multi-line text */
+  flex-shrink: 0;
+}
+.mp-list-text {
+  font-family: "Alata", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  color: #111;
+}
+
+/* image column */
+.mp-col--image { order: 2; display:flex; justify-content:center; align-items:center; position:relative; margin-top: 8px; }
+
+/* decorative orange block behind portrait */
+.mp-imageWrap { position: relative; display:inline-block; }
+.mp-imageWrap::after {
+  content: "";
+  position: absolute;
+  right: -28px;
+  top: -26px;
+  width: 160px;
+  height: 240px;
+  background: #f2892b;
+  z-index: 0;
+  border-radius: 2px;
+}
+
+/* the portrait itself */
+.mp-imageWrap img {
+  width: 360px;
+  max-width: 100%;
+  height: auto;
+  display:block;
+  position: relative;
+  z-index: 1;
+  border-radius: 4px;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.06);
+}
+
+/* responsive tweaks */
+@media (max-width: 980px) {
+  .mp-inner { grid-template-columns: 1fr; }
+  .mp-col--image { order: 1; justify-content:flex-start; }
+  .mp-col--content { order: 2; }
+  .mp-imageWrap::after { display:none; }
+  .mp-imageWrap img { width: 260px; }
+  .mp-name { font-size: 24px; }
+  .mp-title { font-size: 20px; }
+  .mp-list-text { font-size: 15px; line-height: 26px; }
+}

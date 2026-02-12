@@ -1,0 +1,254 @@
+/* =========================
+   TESTIMONIAL SECTION
+========================= */
+
+.testimonials-section {
+  background: #f5f6f7;
+  padding: 90px 0;
+  position: relative;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+.testimonials-header-section {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.ekit-heading--title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 36px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #333;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+}
+
+.testimonials-subtitle {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+  color: #666;
+  margin: 0;
+}
+
+/* =========================
+   WRAPPER
+========================= */
+
+.testimonials-slider {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+.testimonials-wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  align-items: stretch;
+}
+
+/* =========================
+   TESTIMONIAL CARD
+========================= */
+
+.elementskit-single-testimonial-slider {
+  background: #ffffff;
+  border: 2px solid #F5C842;
+  border-radius: 16px;
+  padding: 35px 30px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 260px;
+}
+
+.elementskit-single-testimonial-slider:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 45px rgba(0,0,0,0.15);
+}
+
+/* =========================
+   HEADER (STARS + QUOTE)
+========================= */
+
+.elementskit-commentor-header {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.elementskit-stars {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  color: #F5C842;
+  font-size: 18px;
+  margin-bottom: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.quote-icon {
+  position: absolute;
+  right: 0;
+  top: -5px;
+  font-size: 30px;
+  color: #F5C842;
+  opacity: 0.25;
+}
+
+/* =========================
+   CONTENT TEXT
+========================= */
+
+.elementskit-commentor-content {
+  flex: 1;
+}
+
+.elementskit-commentor-content p {
+  font-family: "Alata", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333;
+  margin: 0 0 25px 0;
+  text-align: left;
+}
+
+/* =========================
+   AUTHOR SECTION
+========================= */
+
+.elementkit-commentor-details {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.elementskit-commentor-image {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 2px solid #F5C842;
+  flex-shrink: 0;
+}
+
+.elementskit-commentor-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.elementskit-author-name {
+  font-family: "Alata", sans-serif;
+  font-size: 17px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* =========================
+   PAGINATION DOTS
+========================= */
+
+.swiper-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 35px;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ddd;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background: #61CE70;
+  transform: scale(1.2);
+}
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 1024px) {
+
+  .testimonials-wrapper {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  .ekit-heading--title {
+    font-size: 30px;
+  }
+
+  .testimonials-subtitle {
+    font-size: 18px;
+  }
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 767px) {
+
+  .testimonials-section {
+    padding: 60px 0;
+  }
+
+  .testimonials-wrapper {
+    grid-template-columns: 1fr;
+    max-width: 360px;
+    margin: auto;
+  }
+
+  .elementskit-single-testimonial-slider {
+    padding: 26px 22px;
+  }
+
+  .elementskit-commentor-content p {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .elementkit-commentor-details {
+    justify-content: center;
+  }
+
+  .ekit-heading--title {
+    font-size: 26px;
+  }
+
+  .testimonials-subtitle {
+    font-size: 16px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 480px) {
+
+  .testimonials-section {
+    padding: 50px 0;
+  }
+
+  .elementskit-single-testimonial-slider {
+    padding: 22px 18px;
+  }
+
+  .elementskit-commentor-content p {
+    font-size: 13.5px;
+  }
+}

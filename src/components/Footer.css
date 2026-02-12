@@ -1,0 +1,673 @@
+/* Footer Section */
+.footer-section {
+  background-color: #ffffff;
+  margin-top: 50px;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Background Decorative Elements */
+.footer-bg-elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Open Book - faint beige outline, behind and slightly to the right */
+.bg-book {
+  position: absolute;
+  top: 20%;
+  right: 15%;
+  width: 280px;
+  height: 180px;
+  opacity: 0.12;
+  z-index: 0;
+}
+
+.bg-book::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  border: 2px solid #D4A574;
+  border-left: none;
+  border-radius: 0 8px 8px 0;
+  background: transparent;
+}
+
+.bg-book::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 50%;
+  height: 100%;
+  border: 2px solid #D4A574;
+  border-right: none;
+  border-radius: 8px 0 0 8px;
+  background: transparent;
+  box-shadow: inset -2px 0 0 0 #D4A574;
+}
+
+/* Pencil - faint beige outline pointing upwards from bottom center */
+.bg-pencil {
+  position: absolute;
+  bottom: 10%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 8px;
+  height: 120px;
+  opacity: 0.15;
+  z-index: 0;
+}
+
+.bg-pencil::before {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 80%;
+  background: transparent;
+  border: 2px solid #D4A574;
+  border-radius: 4px;
+}
+
+.bg-pencil::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -2px;
+  width: 0;
+  height: 0;
+  border-left: 6px solid transparent;
+  border-right: 6px solid transparent;
+  border-top: 20px solid #D4A574;
+  opacity: 0.5;
+}
+
+/* Light Orange Circle 1 - bottom left */
+.bg-circle-1 {
+  position: absolute;
+  bottom: 5%;
+  left: 5%;
+  width: 80px;
+  height: 80px;
+  border: 2px solid #FFB366;
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* Light Grey Circle - top right */
+.bg-circle-2 {
+  position: absolute;
+  top: 10%;
+  right: 10%;
+  width: 60px;
+  height: 60px;
+  border: 2px solid #D3D3D3;
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* Light Orange Circle 2 - top center */
+.bg-circle-3 {
+  position: absolute;
+  top: 15%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50px;
+  height: 50px;
+  border: 2px solid #FFB366;
+  border-radius: 50%;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+/* Light Orange Arrow - bottom right */
+.bg-arrow {
+  position: absolute;
+  bottom: 8%;
+  right: 8%;
+  width: 0;
+  height: 0;
+  border-left: 15px solid transparent;
+  border-right: 15px solid transparent;
+  border-bottom: 30px solid #FFB366;
+  opacity: 0.2;
+  transform: rotate(-45deg);
+  z-index: 0;
+}
+
+/* Dashed Arc - bottom right */
+.bg-arc {
+  position: absolute;
+  bottom: 12%;
+  right: 12%;
+  width: 100px;
+  height: 100px;
+  border: 2px dashed #FFB366;
+  border-top: none;
+  border-right: none;
+  border-radius: 0 0 0 100px;
+  opacity: 0.2;
+  z-index: 0;
+}
+
+.footer-container {
+  max-width: 90%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 2fr 1fr 1.5fr 1.5fr;
+  align-items: flex-start;
+  position: relative;
+  z-index: 1;
+}
+
+/* Column 1 - Logo and Philosophy */
+.footer-about {
+  position: relative;
+}
+
+.footer-about-background {
+  position: relative;
+  background-image: url('../assets/homepicture/aset-2.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 15px;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+.elementor-background-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: #FFFFFF;
+  opacity: 0.87;
+  transition: background 0.3s, border-radius 0.3s, opacity 0.3s;
+  z-index: 1;
+  border-radius: 15px;
+}
+
+.footer-about-content {
+  position: relative;
+  z-index: 2;
+  padding: 30px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.footer-logo-img {
+  width: 250px;
+  height: 100px;
+  object-fit: contain;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+}
+
+.footer-brand-name {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #F58732;
+  margin: 0;
+  padding: 0;
+  text-transform: lowercase;
+  line-height: 1.2;
+}
+
+.footer-brand-tagline {
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #61CE70;
+  margin: 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.footer-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333333;
+  line-height: 1.7;
+  margin: 0;
+  text-align: justify;
+}
+
+/* Column 2 - Quick Links */
+.footer-links {
+  padding-left: 20px;
+}
+
+.footer-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer-nav {
+  width: 100%;
+}
+
+.footer-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-menu .menu-item {
+  position: relative;
+}
+
+.footer-menu .menu-item > .footer-link {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #000000;
+  text-decoration: none;
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.footer-menu .menu-item > .footer-link.active {
+  color: #F58732;
+}
+
+.footer-menu .menu-item > .footer-link:hover {
+  color: #F58732;
+}
+
+.footer-menu .menu-item > .footer-link i {
+  font-size: 12px;
+  margin-left: 8px;
+  transition: transform 0.3s ease;
+}
+
+.footer-menu .menu-item > .footer-link .ha-submenu-indicator-wrap {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: 8px;
+  flex-shrink: 0;
+}
+
+.footer-menu .menu-item > .footer-link .ha-submenu-indicator-wrap i {
+  font-size: 12px;
+  transition: transform 0.3s ease;
+  display: inline-block;
+  color: inherit;
+}
+
+/* Dropdown Menu */
+.footer-menu .menu-item-has-children {
+  position: relative;
+}
+
+/* 🔽 Base hidden state – JS adds .show */
+.footer-menu .sub-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  background-color: #333333;
+  border-radius: 4px;
+  overflow: hidden;
+
+  max-height: 0;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: max-height 0.5s ease, opacity 0.5s ease, transform 0.5s ease;
+
+  margin-top: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 200px;
+  z-index: 1000;
+}
+
+/* 🔽 Open state controlled by React (.show added/removed) */
+.footer-menu .sub-menu.show {
+  max-height: 300px;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* (Optional) rotate arrow when parent has .open (if you add that class in JS)
+.footer-menu .menu-item-has-children.open > .footer-link .ha-submenu-indicator-wrap i {
+  transform: rotate(180deg);
+}
+*/
+
+.footer-menu .sub-menu li {
+  border-bottom: 1px solid #444444;
+}
+
+.footer-menu .sub-menu li:last-child {
+  border-bottom: none;
+}
+
+.footer-menu .sub-menu .footer-link {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  color: #F58732 !important;
+  background-color: transparent;
+  padding: 12px 15px;
+  display: block;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.footer-menu .sub-menu .footer-link:hover {
+  background-color: #F58732;
+  color: #ffffff !important;
+}
+
+/* Column 3 - Contact Us */
+.footer-contact {
+  padding-left: 20px;
+}
+
+.footer-contact .footer-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: #000000;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Elementor Icon List Items */
+.elementor-icon-list-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.elementor-icon-list-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.elementor-icon-list-item:last-child {
+  margin-bottom: 0;
+}
+
+.elementor-icon-list-icon {
+  color: #F58732;
+  font-size: 18px;
+  margin-top: 2px;
+  flex-shrink: 0;
+  width: 20px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.elementor-icon-list-icon i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+}
+
+.elementor-icon-list-icon i svg {
+  width: 100%;
+  height: 100%;
+  stroke: currentColor;
+  fill: none;
+}
+
+.elementor-icon-list-icon .fas {
+  font-size: 18px;
+}
+
+.elementor-icon-list-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #333333;
+  line-height: 1.7;
+  flex: 1;
+}
+
+/* Elementor Social Icons */
+.elementor-social-icons-wrapper {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+  list-style: none;
+  padding: 0;
+}
+
+.elementor-grid-item {
+  display: inline-block;
+}
+
+.elementor-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: #61CE70;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.elementor-social-icon:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  background-color: #4fa85c;
+  color: #ffffff;
+}
+
+.elementor-social-icon i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 18px;
+  height: 18px;
+}
+
+.elementor-social-icon i svg {
+  width: 100%;
+  height: 100%;
+  fill: currentColor;
+}
+
+.elementor-social-icon .fab {
+  font-size: 18px;
+}
+
+.elementor-screen-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Column 4 - Google Map */
+.footer-map {
+  padding-left: 20px;
+}
+
+.footer-map-container {
+  width: 100%;
+  height: 250px;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer-map-container iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Footer Bottom Bar */
+.footer-bottom {
+  background-color: #F58732;
+  width: 100%;
+  padding: 20px 0;
+  margin-top: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-bottom-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  text-align: center;
+}
+
+.footer-copyright {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #ffffff;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.footer-copyright strong {
+  font-weight: 600;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+  
+  .footer-map {
+    grid-column: 1 / -1;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    padding: 40px 20px 30px;
+    gap: 30px;
+  }
+  
+  .footer-about-background {
+    min-height: 350px;
+  }
+  
+  .footer-links,
+  .footer-contact,
+  .footer-map {
+    padding-left: 0;
+  }
+  
+  /* On mobile: show submenus always / stacked */
+  .footer-menu .sub-menu {
+    position: static;
+    max-height: none;
+    opacity: 1;
+    transform: none;
+    margin-top: 10px;
+    margin-left: 20px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .footer-about-background {
+    min-height: 300px;
+  }
+  
+  .footer-about-content {
+    padding: 20px;
+  }
+  
+  .footer-bottom-container {
+    padding: 0 20px;
+  }
+  
+  .footer-copyright {
+    font-size: 12px;
+  }
+}
+.footer-dev-link {
+  color: #000000;  /* nice golden shade */
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.footer-dev-link:hover {
+  color: #000000;
+  text-decoration: underline;
+}
+.footer-phone,
+.footer-email {
+  color: #383737;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+.footer-phone:hover,
+.footer-email:hover {
+  color: #ffdd57;
+  text-decoration: underline;
+}

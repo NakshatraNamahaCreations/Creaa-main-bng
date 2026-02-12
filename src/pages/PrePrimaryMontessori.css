@@ -1,0 +1,380 @@
+.pre-primary-montessori-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+}
+
+/* Banner Section */
+.pre-primary-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.pre-primary-banner-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.pre-primary-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.pre-primary-heading-wrapper {
+  position: relative;
+  width: auto;
+  max-width: auto;
+  top: -50px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Elementor Heading Title Styles */
+.elementor-heading-title {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.pre-primary-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Elementor Section Styles */
+.elementor-section {
+  position: relative;
+  margin-bottom: 0;
+}
+
+.elementor-section + .elementor-section {
+  margin-top: 60px;
+}
+
+.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 1140px;
+}
+
+.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 1140px;
+}
+
+.elementor-section .elementor-container {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+  overflow: visible;
+}
+
+/* .elementor-container.elementor-column-gap-default {
+  gap: 30px;
+} */
+
+.elementor *, .elementor :after, .elementor :before {
+  box-sizing: border-box;
+}
+
+/* Elementor Column Styles */
+.elementor-column {
+  position: relative;
+  min-height: 1px;
+  display: flex;
+  flex-direction: column;
+}
+
+.elementor-col-50 {
+  width: 50%;
+}
+
+.elementor-top-column {
+  align-content: flex-start;
+}
+
+.elementor-element {
+  --widgets-spacing: 20px 20px;
+  --widgets-spacing-row: 20px;
+  --widgets-spacing-column: 20px;
+}
+
+.elementor-element {
+  --flex-direction: initial;
+  --flex-wrap: initial;
+  --justify-content: initial;
+  --align-items: initial;
+  --align-content: initial;
+  --gap: initial;
+  --flex-basis: initial;
+  --flex-grow: initial;
+  --flex-shrink: initial;
+  --order: initial;
+  --align-self: initial;
+  align-self: var(--align-self);
+  flex-basis: var(--flex-basis);
+  flex-grow: var(--flex-grow);
+  flex-shrink: var(--flex-shrink);
+  order: var(--order);
+}
+
+.elementor-widget-wrap {
+  width: 100%;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+.elementor-element-populated {
+  padding: 0;
+}
+
+/* Elementor Widget Styles */
+.elementor-widget {
+  position: relative;
+}
+
+.elementor-widget-container {
+  position: relative;
+}
+
+.elementor-widget-image {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.elementor-widget-image img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+  font-family: "Alata", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.elementor-heading-title.elementor-size-default {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* Animation Classes */
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.fadeInLeft {
+  animation-name: fadeInLeft;
+}
+
+.fadeInRight {
+  animation-name: fadeInRight;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .elementor-section.elementor-section-boxed > .elementor-container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .pre-primary-banner-image {
+    height: 300px;
+  }
+
+  .pre-primary-title {
+    font-size: 36px;
+  }
+
+  .pre-primary-heading-wrapper {
+    top: -30px;
+  }
+
+  .elementor-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .elementor-col-50 {
+    width: 100%;
+  }
+
+  .elementor-container.elementor-column-gap-default {
+    gap: 20px;
+  }
+}
+
+/* Four Primary Environments Section */
+.environments-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+}
+
+.environments-section .elementor-container {
+  justify-content: flex-start;
+}
+
+.environments-section .elementor-widget-wrap {
+  width: 100%;
+  max-width: 100%;
+}
+
+.elementor-col-100 {
+  width: 100%;
+}
+
+.environments-title {
+  font-family: "Poppins", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #F58732;
+  text-align: left;
+  margin: 0 0 30px 0;
+  padding: 0;
+}
+
+/* Elementor Icon List Styles */
+.elementor-icon-list-items {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.elementor-icon-list-items.environments-list {
+  margin: 0;
+  padding: 0;
+}
+
+.elementor-icon-list-items i {
+  font-size: 16px;
+}
+
+.elementor-icon-list-item {
+  align-items: center;
+  display: flex;
+  font-size: inherit;
+}
+
+.elementor-icon-list-item.environment-item {
+  margin-bottom: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  color: #333;
+  justify-content: flex-start;
+  text-align: left;
+}
+
+.elementor-icon-list-icon {
+  text-align: left;
+  flex-shrink: 0;
+  margin-right: 15px;
+}
+
+.elementor-icon-list-icon i {
+  color: #2F9E52;
+  transition: color 0.3s;
+  font-size: 16px;
+  width: 1.25em;
+  display: inline-block;
+  font-style: normal;
+}
+
+.icon.icon-open-book {
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon.icon-open-book::before {
+  content: "\eaf2";
+  font-family: elementskit !important;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #2F9E52 !important;
+  display: inline-block;
+}
+
+.elementor-icon-list-text {
+  flex: 1;
+}
+
+.elementor-icon-list-text.environment-text {
+  color: #333;
+}
+
+@media screen and (max-width: 480px) {
+  .pre-primary-title {
+    font-size: 28px;
+  }
+
+  .elementor-widget-heading .elementor-heading-title {
+    font-size: 14px;
+  }
+
+  .environments-title {
+    font-size: 20px;
+  }
+
+  .environment-item {
+    font-size: 16px;
+  }
+}

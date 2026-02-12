@@ -1,0 +1,180 @@
+/* Scroll Reveal Animations for Home Page */
+
+.scroll-reveal-section {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal-section.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Column animations within sections */
+.scroll-reveal-section.revealed .about-column-1,
+.scroll-reveal-section.revealed .second-row-column-1,
+.scroll-reveal-section.revealed .third-row-column-1 {
+  animation: fadeInLeft 0.8s ease-out forwards;
+}
+
+.scroll-reveal-section.revealed .about-column-2,
+.scroll-reveal-section.revealed .second-row-column-2,
+.scroll-reveal-section.revealed .third-row-column-2 {
+  animation: fadeInUp 0.8s ease-out 0.2s forwards;
+}
+
+/* FadeInDown animation for image circle wrapper in about-column-2 */
+.scroll-reveal-section.revealed .about-column-2 .image-circle-wrapper {
+  animation: fadeInDown 0.8s ease-out 0.2s forwards;
+}
+
+.scroll-reveal-section.revealed .about-column-3,
+.scroll-reveal-section.revealed .second-row-column-3,
+.scroll-reveal-section.revealed .third-row-column-3 {
+  animation: fadeInRight 0.8s ease-out 0.4s forwards;
+}
+
+/* Initial state for columns */
+.about-column-1,
+.about-column-2,
+.about-column-3,
+.second-row-column-1,
+.second-row-column-2,
+.second-row-column-3,
+.third-row-column-1,
+.third-row-column-2,
+.third-row-column-3 {
+  opacity: 0;
+}
+
+/* Fade In Left Animation */
+.scroll-reveal-section.fade-in-left {
+  opacity: 0;
+  transform: translateX(-50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal-section.fade-in-left.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Fade In Right Animation */
+.scroll-reveal-section.fade-in-right {
+  opacity: 0;
+  transform: translateX(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal-section.fade-in-right.revealed {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Fade In Up Animation (default) */
+.scroll-reveal-section.fade-in-up {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal-section.fade-in-up.revealed {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Scale Animation */
+.scroll-reveal-section.fade-in-scale {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal-section.fade-in-scale.revealed {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* Stagger delay for child elements */
+.scroll-reveal-section.revealed .stagger-item:nth-child(1) {
+  animation-delay: 0.1s;
+}
+
+.scroll-reveal-section.revealed .stagger-item:nth-child(2) {
+  animation-delay: 0.2s;
+}
+
+.scroll-reveal-section.revealed .stagger-item:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+.scroll-reveal-section.revealed .stagger-item:nth-child(4) {
+  animation-delay: 0.4s;
+}
+
+.stagger-item {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.scroll-reveal-section.revealed .stagger-item {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Keyframe Animations */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+

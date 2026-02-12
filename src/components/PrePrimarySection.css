@@ -1,0 +1,72 @@
+/* src/components/PrePrimarySection.css */
+
+.preprimary-section {
+    padding: 64px 0;
+    background: #fff;
+    font-family: "Alata", sans-serif;
+  }
+  
+  .preprimary-container {
+    max-width: 75%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: center;
+  }
+  
+  .preprimary-container--reverse {
+    /* still 2 columns, just different content order on desktop via JSX */
+  }
+  
+  .preprimary-col--image {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .preprimary-img {
+    width: 100%;
+    max-width: 550px;
+    border-radius: 32px;
+    display: block;
+  }
+  
+  .preprimary-col--text {
+    color: #111;
+  }
+  
+  .preprimary-heading {
+    font-size: 1.35rem;
+    margin-bottom: 16px;
+  }
+  
+  .preprimary-text {
+    font-size: 1.2rem;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 900px) {
+    .preprimary-container {
+      grid-template-columns: 1fr;
+    }
+  
+    .preprimary-container--reverse .preprimary-col--image {
+      order: 2;
+    }
+  
+    .preprimary-container--reverse .preprimary-col--text {
+      order: 1;
+    }
+  
+    .preprimary-section {
+      padding: 40px 0;
+    }
+  
+    .preprimary-img {
+      max-width: 100%;
+    }
+  }
+  

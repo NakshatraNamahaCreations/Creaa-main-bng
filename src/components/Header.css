@@ -1,0 +1,187 @@
+/* Base */
+* { box-sizing: border-box; }
+
+.site-header {
+  position: sticky;
+  top: 0;
+  padding: 20px;
+  z-index: 2000;
+  background: #fff;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+  font-family: 'Alata', sans-serif !important;
+}
+
+/* header sizing */
+.header-inner {
+  max-width: 98%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 78px;
+  padding: 0 20px;
+  font-family: 'Alata', sans-serif !important;
+}
+
+/* brand */
+.brand img {
+  height: 106px;
+  display: block;
+}
+
+/* hamburger (mobile) */
+.hamburger {
+  display:none;
+  background: none;
+  border: 0;
+  width: 48px;
+  height: 44px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.hamburger span {
+  display: block;
+  height: 2px;
+  background: #111;
+  margin: 6px 0;
+  transition: all .25s ease;
+}
+.hamburger.is-open span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
+.hamburger.is-open span:nth-child(2) { opacity: 0; }
+.hamburger.is-open span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
+
+/* main nav */
+.main-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+/* nav items */
+.main-nav a,
+.main-nav button.sub-trigger {
+  display: inline-block;
+  padding: 12px 10px;
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+}
+
+/* has-sub */
+.has-sub {
+  position: relative;
+}
+
+/* dropdown (desktop) */
+.dropdown {
+  position: absolute;
+  left: 50%;
+  top: calc(100% + 6px);
+  width: 220px;
+  transform: translateX(-50%) translateY(6px); /* initial small offset for nicer animation */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity .22s ease, transform .22s ease;
+  background: #f2892b;
+  color: #fff;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  border-radius: 2px;
+  padding: 10px 0;
+  z-index: 1000;
+  white-space: nowrap;
+}
+
+/* JS-controlled show class */
+.dropdown.show {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+  transform: translateX(-50%) translateY(0) !important;
+}
+
+/* list in dropdown */
+.dropdown ul { list-style: none; margin: 0; padding: 0; display: block; }
+.dropdown li { display: block; }
+.dropdown li a {
+  display: block;
+  color: #fff;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* subtle hover inside dropdown */
+.dropdown li a:hover {
+  background: rgba(255,255,255,0.06);
+}
+
+/* IMPORTANT: remove CSS hover show rules so JS timer works */
+/* If you have an existing rule like:
+.has-sub:hover > .dropdown,
+.has-sub:focus-within > .dropdown { ... }
+make sure to delete/comment it - otherwise JS timing will be overridden. */
+
+/* layout adjustments for small screens */
+@media (max-width: 990px) {
+  .header-inner { padding: 0 14px; }
+  .hamburger { display: flex; }
+  .main-nav {
+    position: fixed;
+    top: 78px;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: #fff;
+    padding: 20px;
+    transform: translateY(-6px);
+    transition: transform .2s ease, opacity .2s ease;
+    display: block;
+    overflow: auto;
+    height: calc(100vh - 78px);
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+    opacity: 0;
+    pointer-events: none;
+    z-index: 1500;
+  }
+  .main-nav.open { opacity: 1; pointer-events: auto; transform: none; }
+  .main-nav ul { flex-direction: column; gap: 0; }
+  .main-nav a,
+  .main-nav button.sub-trigger { padding: 16px 10px; border-bottom: 1px solid rgba(0,0,0,0.04); }
+
+  /* mobile dropdown becomes simple accordion list inside nav */
+  .dropdown {
+    position: relative;
+    top: 0;
+    left: 0;
+    transform: none;
+    opacity: 1;
+    pointer-events: auto;
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+  }
+  .dropdown li a {
+    color: #222;
+    padding-left: 30px;
+    background: #f7f7f7;
+    margin: 8px 0;
+    border-radius: 6px;
+  }
+}
+
+/* accessibility: visible focus ring */
+.main-nav a:focus,
+.main-nav button:focus,
+.hamburger:focus {
+  outline: 3px solid rgba(242,137,43,0.18);
+  outline-offset: 3px;
+}
+
+.dropdown { will-change: transform, opacity; }

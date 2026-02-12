@@ -1,0 +1,250 @@
+.friyay-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner Section */
+.friyay-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 0;
+}
+
+.friyay-banner-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.friyay-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.friyay-heading-wrapper {
+  position: relative;
+  width: auto;
+  max-width: auto;
+  top: -50px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Elementor Heading Title Styles */
+.elementor-heading-title {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+/* Elementor Widget Wrap */
+.elementor-widget-wrap {
+  width: 100%;
+
+  align-content: flex-start;
+}
+
+.friyay-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  .friyay-banner-image {
+    height: 300px;
+  }
+
+  .friyay-title {
+    font-size: 36px;
+  }
+
+  .friyay-heading-wrapper {
+    top: -30px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .friyay-title {
+    font-size: 28px;
+  }
+}
+
+/* Content Section */
+.friyay-content-section {
+  padding: 60px 0;
+  background-color: #ffffff;
+  width: 100%;
+}
+
+.friyay-content-section .elementor-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+}
+
+.friyay-content-section .elementor-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -10px;
+}
+
+.friyay-content-section .elementor-column {
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.friyay-content-section .elementor-col-50 {
+  width: 50%;
+}
+
+/* Left Column Styles */
+.elementor-element-friyay-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.elementor-element.elementor-element-49891ce .elementor-heading-title {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  color: #F58732;
+  text-align: left;
+  margin: 0 0 30px 0;
+  padding: 0;
+  line-height: 1;
+}
+
+.friyay-heading {
+  font-family: "Montserrat", Sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+  color: #F58732;
+  text-align: left;
+  margin: 0 0 30px 0;
+  padding: 0;
+  line-height: 1;
+}
+
+/* Icon List Styles */
+.elementor-element-c360f0a .elementor-icon-list-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.elementor-element-c360f0a .elementor-icon-list-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  color: #333;
+  text-align: left;
+}
+
+.elementor-element-c360f0a .elementor-icon-list-icon {
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.elementor-element-c360f0a .elementor-icon-list-icon i {
+  color: #2F9E52;
+  font-size: 20px;
+}
+
+.elementor-element-c360f0a .elementor-icon-list-text {
+  flex: 1;
+  line-height: 1.5;
+}
+
+/* Right Column - Video Styles */
+.elementor-element-74bceba {
+  display: flex;
+  flex-direction: column;
+}
+
+.elementor-element-8329749 {
+  width: 100%;
+}
+
+.elementor-element-8329749 .elementor-widget-container {
+  width: 100%;
+  position: relative;
+  padding-bottom: 56.25%; /* 16:9 aspect ratio */
+  height: 0;
+  overflow: hidden;
+}
+
+.elementor-element-8329749 .elementor-wrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.elementor-element-8329749 .elementor-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Responsive Design for Content Section */
+@media screen and (max-width: 768px) {
+  .friyay-content-section .elementor-col-50 {
+    width: 100%;
+    margin-bottom: 30px;
+  }
+
+  .friyay-heading {
+    font-size: 28px;
+  }
+
+  .elementor-element-c360f0a .elementor-icon-list-item {
+    font-size: 15px;
+    margin-bottom: 12px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .friyay-content-section {
+    padding: 40px 0;
+  }
+
+  .friyay-heading {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .elementor-element-c360f0a .elementor-icon-list-icon i {
+    font-size: 18px;
+  }
+}
+

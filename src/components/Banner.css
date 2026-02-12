@@ -1,0 +1,136 @@
+.banner-container {
+  position: relative;
+  width: 100%;
+  height: 600px;
+  overflow: hidden;
+}
+
+.banner-slider {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.banner-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+  z-index: 1;
+}
+
+.banner-slide.active {
+  opacity: 1;
+  z-index: 2;
+}
+
+/* Overlay */
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    rgba(14, 12, 12, 0.65),
+    rgba(14, 12, 12, 0.65)
+  );
+  z-index: 1;
+}
+
+/* Text Container */
+.banner-text-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 3;
+
+  width: 90%;
+  max-width: 900px;
+  padding: 0 20px;
+
+  text-align: center;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.banner-text-container.active {
+  opacity: 1;
+}
+
+/* Text */
+.banner-text {
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+  margin: 0;
+}
+
+/* Main Heading */
+.banner-text-main {
+  font-size: clamp(1.6rem, 4vw, 3.5rem);
+  line-height: 1.3;
+  font-weight: 600;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.banner-text-main.banner-text-small {
+  font-size: clamp(1.4rem, 3.5vw, 2.8rem);
+}
+
+/* ===================== */
+/* RESPONSIVE STYLES */
+/* ===================== */
+
+@media screen and (max-width: 1024px) {
+  .banner-container {
+    height: 500px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .banner-container {
+    height: 380px;
+  }
+
+  .banner-text-container {
+    top: 52%;
+    width: 92%;
+    padding: 0 15px;
+  }
+
+  .banner-text-main {
+    font-size: clamp(1.4rem, 5vw, 2.2rem);
+    line-height: 1.35;
+  }
+
+  .banner-text-main.banner-text-small {
+    font-size: clamp(1.3rem, 4.5vw, 2rem);
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .banner-container {
+    height: 320px;
+  }
+
+  .banner-text-container {
+    top: 55%;
+    width: 95%;
+  }
+
+  .banner-text-main {
+    font-size: clamp(1.2rem, 5.5vw, 1.6rem);
+    line-height: 1.4;
+  }
+
+  .banner-overlay {
+    background: linear-gradient(
+      rgba(14, 12, 12, 0.7),
+      rgba(14, 12, 12, 0.7)
+    );
+  }
+}

@@ -1,0 +1,72 @@
+/* Make sure Alata font is loaded globally via Google Fonts link */
+
+/* Container */
+.rules-section {
+    padding: 60px 15px;
+    background: #ffffff;
+  }
+  
+  .rules-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+  
+  /* Heading */
+  .rules-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 28px;
+    line-height: 25px;
+    color: #f58732; /* rgb(245, 135, 50) */
+    margin-bottom: 20px;
+  }
+  
+  /* List */
+  .rules-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  /* Item */
+  .rules-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  
+  /* Icon */
+  .rules-icon {
+    font-size: 18px;
+    color: #15b369; /* green thumb icon */
+    margin-top: 4px;
+    flex-shrink: 0;
+  }
+  
+  /* Text */
+  .rules-text {
+    font-family: "Alata", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    color: #000000;
+    max-width: 900px; /* so text forms a nice long line like screenshot */
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    .rules-section {
+      padding: 40px 15px;
+    }
+  
+    .rules-title {
+      font-size: 26px;
+    }
+  
+    .rules-text {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+  

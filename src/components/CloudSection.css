@@ -1,0 +1,63 @@
+.cloud-section {
+  position: relative;
+  height: 100px;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.elementor-shape {
+  direction: ltr;
+  left: 0;
+  line-height: 0;
+  overflow: hidden;
+  position: absolute;
+  width: 100%;
+}
+
+.elementor-shape-bottom {
+  bottom: -4px;
+  transform: rotate(0deg);
+}
+
+.elementor-shape-fill {
+  fill: #F5883045;
+  transform: rotateY(0deg);
+  transform-origin: center;
+}
+
+.elementor-shape svg {
+  display: block;
+  width: calc(100% + 1.3px);
+  height: 100px;
+}
+
+/* Responsive adjustments */
+@media screen and (max-width: 1024px) {
+  .cloud-section {
+    height: 80px;
+  }
+  
+  .elementor-shape svg {
+    height: 80px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .cloud-section {
+    height: 60px;
+  }
+  
+  .elementor-shape svg {
+    height: 60px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .cloud-section {
+    height: 50px;
+  }
+  
+  .elementor-shape svg {
+    height: 50px;
+  }
+}

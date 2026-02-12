@@ -1,0 +1,115 @@
+/* src/components/MathLanguageSection.css */
+
+.ml-section {
+    padding: 52px 0;
+    background: #ffffff;
+    font-family: "Alata", sans-serif;
+  }
+  
+  .ml-container {
+    max-width: 75%;
+    margin: 0 auto;
+    padding: 0 20px;
+  
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    gap: 40px;
+    align-items: center;
+  }
+  
+  /* for the second section, we still use same grid but content order comes from JSX */
+  .ml-container--reverse {
+    /* no extra styles needed, but you can tweak if you want */
+  }
+  
+  .ml-col--text {
+    color: #111;
+  }
+  
+  .ml-heading {
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 14px;
+    letter-spacing: 0.04em;
+  }
+  
+  .ml-heading--green {
+    color: #19a851; /* same tone as site */
+  }
+  
+  .ml-heading--orange {
+    color: #f28c28;
+  }
+  
+  .ml-body {
+    font-size: 0.98rem;
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+  
+  /* image frame (green/orange rounded block behind image) */
+  .ml-col--image {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .ml-image-frame {
+    width: 100%;
+    max-width: 520px;
+    padding: 48px 60px;
+  
+    border-radius: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .ml-image-frame--green {
+    background-color: #19a851;
+  }
+  
+  .ml-image-frame--orange {
+    background-color: #f7941d;
+  }
+
+  .ml-image {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    display: block;
+  }
+  
+  /* Responsive */
+  /* @media (max-width: 400px) {
+    .ml-container {
+      width: 90%  !important;
+    }
+  } */
+  @media (max-width: 900px) {
+    .ml-section {
+      padding: 48px 0;
+    }
+   
+    .ml-container,
+    .ml-container--reverse {
+      grid-template-columns: 1fr;
+    }
+  
+    .ml-col--image {
+      order: -1; /* image first on mobile; remove if you don't want this */
+    }
+  
+    .ml-image-frame {
+      padding: 32px 24px;
+      max-width: 100%;
+    }
+  }
+  .ml-image-frame--yellow {
+    background-color: #f7d842; /* soft Montessori yellow */
+  }
+
+  .ml-heading--yellow {
+    color: #f7d842; /* same tone as site */
+  }
+
+

@@ -1,0 +1,156 @@
+/* GOOGLE FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Alata&family=Poppins:wght@400;600;700&display=swap');
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.usha-section {
+  padding: 44px 0;
+  background: #fff;
+}
+
+/* LAYOUT */
+.usha-wrapper {
+  display: flex;
+  gap: 43px;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.usha-col { box-sizing: border-box; }
+
+/* TEXT COLUMN */
+.usha-text-col {
+  flex: 1 1 45%;
+  min-width: 220px;
+}
+
+/* IMAGE COLUMN */
+.usha-img-col {
+  width: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 90px; /* SAME AS YOUR DESIGN */
+  position: relative;
+}
+
+/* IMAGE + ORANGE BLOCK */
+.usha-img-box {
+  position: relative;
+  display: inline-block;
+}
+
+.usha-img-box::before {
+  content: "";
+  position: absolute;
+  right: 40px;
+  top: -20px;
+  width: 370px;
+  height: 420px;
+  background: #61ce70;
+  border-radius: 2px;
+  z-index: 0;
+}
+
+.usha-img-box img {
+  width: 430px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 12px 32px rgba(0,0,0,0.08);
+}
+
+/* TEXT STYLES */
+.usha-name {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 28px;
+  color: #f2892b;
+  margin: 6px 0 10px;
+}
+
+.usha-degree {
+  font-family: "Poppins";
+  font-weight: 700;
+  font-size: 20px;
+  color: #111;
+  margin-bottom: 8px;
+}
+
+.usha-role {
+  font-family: "Poppins";
+  font-weight: 600;
+  font-size: 16px;
+  color: #29b36a;
+  margin-bottom: 18px;
+}
+
+/* CONTACT STYLES */
+.usha-contacts {
+  display: flex;
+  gap: 26px;
+  flex-wrap: wrap;
+  margin-bottom: 18px;
+}
+
+.usha-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.usha-contact-icon {
+  color: #29b36a;
+  font-size: 18px;
+}
+
+.usha-contact-text,
+.usha-contact-link {
+  font-family: "Alata";
+  font-size: 16px;
+  line-height: 28px;
+  color: #111;
+  text-decoration: none;
+}
+
+/* BIO */
+.usha-bio {
+  font-family: "Alata";
+  font-size: 16px;
+  line-height: 28px;
+  color: #111;
+  margin-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 980px) {
+  .usha-wrapper {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .usha-img-col {
+    margin-top: 0;
+    width: 100%;
+  }
+
+  .usha-img-box img {
+    width: 260px;
+  }
+
+  .usha-img-box::before {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .usha-name { font-size: 22px; }
+  .usha-degree { font-size: 18px; }
+  .usha-bio { font-size: 15px; line-height: 26px; }
+}

@@ -1,0 +1,927 @@
+.elementary-montessori-page {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Banner Section */
+.elementary-banner-section {
+  position: relative;
+  width: 100%;
+  margin-bottom: 60px;
+}
+
+.elementary-banner-image {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: visible;
+}
+
+.elementary-banner-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3));
+  z-index: 1;
+}
+
+.elementary-heading-wrapper {
+  position: relative;
+  width: auto;
+  max-width: auto;
+  top: -50px;
+  text-align: center;
+  z-index: 2;
+}
+
+/* Elementor Heading Title Styles */
+.elementor-heading-title {
+  line-height: 1;
+  margin: 0;
+  padding: 0;
+}
+
+.elementary-title {
+  font-family: "Poppins", Sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  color: #FFFFFF;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+/* Elementor Section Styles */
+.elementor-section {
+  position: relative;
+  margin-bottom: 0;
+}
+
+.elementor-section + .elementor-section {
+  margin-top: 60px;
+}
+
+.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 1140px;
+}
+
+.elementor-section.elementor-section-boxed > .elementor-container {
+  max-width: 1140px;
+}
+
+.elementor-section .elementor-container {
+  display: flex;
+  margin-left: auto;
+  margin-right: auto;
+  position: relative;
+}
+
+.elementor-container.elementor-column-gap-default {
+  gap: 30px;
+}
+
+.elementor *, .elementor :after, .elementor :before {
+  box-sizing: border-box;
+}
+
+/* Elementor Column Styles */
+.elementor-column {
+  position: relative;
+  min-height: 1px;
+  display: flex;
+  flex-direction: column;
+}
+
+.elementor-col-50 {
+  width: 50%;
+}
+
+.elementor-top-column {
+  align-content: flex-start;
+}
+
+.elementor-element {
+  --widgets-spacing: 20px 20px;
+  --widgets-spacing-row: 20px;
+  --widgets-spacing-column: 20px;
+}
+
+.elementor-element {
+  --flex-direction: initial;
+  --flex-wrap: initial;
+  --justify-content: initial;
+  --align-items: initial;
+  --align-content: initial;
+  --gap: initial;
+  --flex-basis: initial;
+  --flex-grow: initial;
+  --flex-shrink: initial;
+  --order: initial;
+  --align-self: initial;
+  align-self: var(--align-self);
+  flex-basis: var(--flex-basis);
+  flex-grow: var(--flex-grow);
+  flex-shrink: var(--flex-shrink);
+  order: var(--order);
+}
+
+.elementor-widget-wrap {
+  width: 100%;
+  flex-wrap: wrap;
+  align-content: flex-start;
+}
+
+.elementor-element-populated {
+  padding: 0;
+}
+
+/* Elementor Widget Styles */
+.elementor-widget {
+  position: relative;
+}
+
+.elementor-widget-container {
+  position: relative;
+}
+
+.elementor-widget-image {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+
+.elementor-widget-image img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+
+.elementor-widget-heading .elementor-heading-title {
+  font-family: "Alata", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.elementor-heading-title.elementor-size-default {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Animation Classes */
+.animated {
+  animation-duration: 1s;
+  animation-fill-mode: both;
+}
+
+.fadeInLeft {
+  animation-name: fadeInLeft;
+}
+
+.fadeInRight {
+  animation-name: fadeInRight;
+}
+
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translate3d(-100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translate3d(100%, 0, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 1024px) {
+  .elementor-section.elementor-section-boxed > .elementor-container {
+    max-width: 100%;
+    padding: 0 20px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .elementary-banner-image {
+    height: 300px;
+  }
+
+  .elementary-title {
+    font-size: 36px;
+  }
+
+  .elementary-heading-wrapper {
+    top: -30px;
+  }
+
+  .elementor-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .elementor-col-50 {
+    width: 100%;
+  }
+
+  .elementor-container.elementor-column-gap-default {
+    gap: 20px;
+  }
+}
+
+/* Four Primary Environments Section */
+.environments-section {
+  
+  background-color: #ffffff;
+}
+
+.elementor-col-100 {
+  width: 100%;
+}
+
+.elementor-widget-wrap > .elementor-element {
+  width: 100%;
+}
+
+.environments-title {
+  font-family: "Alata", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  color: #F58732;
+  text-align: center;
+  margin: 0 0 40px 0;
+  padding: 0;
+}
+
+/* Elementor Icon List Widget Styles */
+.elementor-element.elementor-element-c20c52e {
+  --e-icon-list-icon-size: 20px;
+  --icon-vertical-offset: 0px;
+  width: 100%;
+}
+
+.elementor-widget.elementor-widget-icon-list {
+  position: relative;
+}
+
+.elementor-align-left {
+  text-align: left;
+}
+
+.elementor-icon-list-items {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+.elementor-icon-list-item {
+  align-items: center;
+  display: flex;
+  font-size: inherit;
+  justify-content: flex-start;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.elementor-icon-list-item:last-child {
+  margin-bottom: 0;
+}
+
+.elementor-icon-list-icon {
+  text-align: left;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+
+.elementor-icon-list-icon i {
+  color: #2F9E52 !important;
+  transition: color 0.3s;
+  font-size: var(--e-icon-list-icon-size, 20px);
+  width: 1.25em;
+  display: inline-block;
+  font-style: normal;
+}
+
+.icon.icon-open-book {
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon.icon-open-book::before {
+  content: "📖";
+  font-family: "Alata", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color: #2F9E52;
+}
+
+.elementor-icon-list-text {
+  font-family: "Alata", sans-serif;
+  font-size: 18px;
+  color: #333;
+  flex: 1;
+}
+
+/* .green-bar {
+  width: 100%;
+  max-width: 400px;
+  height: 8px;
+  background-color: #61CE70;
+  border-radius: 0 8px 8px 0;
+  margin-top: 20px;
+  margin-left: 0;
+} */
+
+@media screen and (max-width: 480px) {
+  .elementary-title {
+    font-size: 28px;
+  }
+
+  .elementor-widget-heading .elementor-heading-title {
+    font-size: 14px;
+  }
+
+  .environments-title {
+    font-size: 20px;
+  }
+
+  .elementor-icon-list-item {
+    font-size: 16px;
+  }
+  
+  .elementor-icon-list-text {
+    font-size: 16px;
+  }
+}
+
+/* Mathematics Section */
+.mathematics-section {
+ 
+  background-color: #ffffff;
+  overflow: visible;
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.mathematics-section .elementor-container {
+  overflow: visible;
+  position: relative;
+}
+
+.mathematics-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #2F9E52;
+  text-align: left;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.mathematics-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Right Column Styling - Green Background Card */
+.elementor-element.elementor-element-b0f24dd:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
+.elementor-element.elementor-element-b0f24dd > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+  background-color: #33B570;
+  position: relative;
+  z-index: 0;
+}
+
+.elementor-element.elementor-element-b0f24dd > .elementor-element-populated {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  margin: 0px -100px 0px 80px;
+  --e-column-margin-right: -100px;
+  --e-column-margin-left: 80px;
+  padding: 40px 0px 40px 0px;
+}
+
+.elementor-element.elementor-element-b0f24dd > .elementor-element-populated,
+.elementor-element.elementor-element-b0f24dd > .elementor-element-populated > .elementor-background-overlay,
+.elementor-element.elementor-element-b0f24dd > .elementor-background-slideshow {
+  border-radius: 30px 0px 0px 30px;
+}
+
+
+
+.elementor:not(.elementor-bc-flex-widget) .elementor-widget-wrap {
+  display: flex;
+}
+
+.elementor-widget-wrap {
+  align-content: flex-start;
+  flex-wrap: wrap;
+  position: relative;
+  width: 100%;
+}
+
+.elementor-widget-image {
+  text-align: center;
+}
+
+.elementor-element.elementor-element-c29ad7f.elementor-widget-image {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  margin-left: -80px;
+  margin-top: 20px;
+}
+
+.elementor-element.elementor-element-c29ad7f .elementor-widget-container {
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element.elementor-element-c29ad7f img {
+  box-shadow: 0px 0px 10px 0px #33B570;
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  border-radius: 0;
+  height: auto;
+  max-width: 100%;
+  position: relative;
+  z-index: 3;
+}
+
+.mathematics-image {
+  width: 450px;
+  height: 250px;
+  aspect-ratio: 450 / 250;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0px 0px 10px 0px #33B570;
+  border: none;
+  border-radius: 12px 0px 0px 12px;
+  position: relative;
+  z-index: 3;
+}
+
+@media screen and (max-width: 768px) {
+  .mathematics-heading {
+    font-size: 24px;
+  }
+
+  .mathematics-description {
+    font-size: 14px;
+  }
+
+  .mathematics-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .mathematics-section .elementor-col-50 {
+    width: 100%;
+  }
+  
+  .elementor-element.elementor-element-b0f24dd > .elementor-widget-wrap.elementor-element-populated {
+    margin: 0;
+    padding: 30px 0;
+  }
+  
+  .mathematics-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Language Section */
+.language-section {
+  
+  background-color: #ffffff;
+  overflow: visible;
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.language-section .elementor-container {
+  overflow: visible;
+  position: relative;
+}
+
+.language-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #F58732;
+  text-align: left;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.language-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Left Column - Orange Background Card */
+.elementor-element.elementor-element-lang-image:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
+.elementor-element.elementor-element-lang-image > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+  background-color: #F58732;
+  position: relative;
+  z-index: 0;
+}
+
+.elementor-element.elementor-element-lang-image > .elementor-element-populated {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  margin: 0px 100px 0px -100px;
+  --e-column-margin-right: 100px;
+  --e-column-margin-left: -100px;
+  padding: 40px 0px 40px 0px;
+}
+
+.elementor-element.elementor-element-lang-image > .elementor-element-populated,
+.elementor-element.elementor-element-lang-image > .elementor-element-populated > .elementor-background-overlay,
+.elementor-element.elementor-element-lang-image > .elementor-background-slideshow {
+  border-radius: 0px 30px 30px 0px;
+}
+
+.elementor-element.elementor-element-lang-img-widget.elementor-widget-image {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  margin-left: 120px;
+  margin-top: 20px;
+}
+
+.elementor-element.elementor-element-lang-img-widget .elementor-widget-container {
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element.elementor-element-lang-img-widget img {
+  box-shadow: 0px 0px 10px 0px #F58732;
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  border-radius: 0;
+  height: auto;
+  max-width: 100%;
+  position: relative;
+  z-index: 3;
+}
+
+.language-image {
+  width: 450px;
+  height: 250px;
+  aspect-ratio: 450 / 250;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0px 0px 10px 0px #F58732;
+  border: none;
+  border-radius: 0;
+  position: relative;
+  z-index: 3;
+}
+
+@media screen and (max-width: 768px) {
+  .language-heading {
+    font-size: 24px;
+  }
+
+  .language-description {
+    font-size: 14px;
+  }
+
+  .language-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .language-section .elementor-col-50 {
+    width: 100%;
+  }
+  
+  .elementor-element.elementor-element-lang-image > .elementor-element-populated {
+    margin: 0;
+    padding: 30px 0;
+  }
+  
+  .language-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Science, Geography and History Section */
+.science-section {
+
+  background-color: #ffffff;
+  overflow: visible;
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.science-section .elementor-container {
+  overflow: visible;
+  position: relative;
+}
+
+.science-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #FFC107;
+  text-align: left;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.science-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+}
+
+/* Right Column - Yellow Background Card */
+.elementor-element.elementor-element-science-image:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
+.elementor-element.elementor-element-science-image > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+  background-color: #FFC107;
+  position: relative;
+  z-index: 0;
+}
+
+.elementor-element.elementor-element-science-image > .elementor-element-populated {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  margin: 0px -100px 0px 80px;
+  --e-column-margin-right: -100px;
+  --e-column-margin-left: 80px;
+  padding: 40px 0px 40px 0px;
+}
+
+.elementor-element.elementor-element-science-image > .elementor-element-populated,
+.elementor-element.elementor-element-science-image > .elementor-element-populated > .elementor-background-overlay,
+.elementor-element.elementor-element-science-image > .elementor-background-slideshow {
+  border-radius: 30px 0px 0px 30px;
+}
+
+.elementor-element.elementor-element-science-img-widget.elementor-widget-image {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  margin-left: -100px;
+  margin-top: 20px;
+}
+
+.elementor-element.elementor-element-science-img-widget .elementor-widget-container {
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element.elementor-element-science-img-widget img {
+  box-shadow: 0px 0px 10px 0px #FFC107;
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  border-radius: 0;
+  height: auto;
+  max-width: 100%;
+  position: relative;
+  z-index: 3;
+}
+
+.science-image {
+  width: 450px;
+  height: 250px;
+  aspect-ratio: 450 / 250;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0px 0px 10px 0px #FFC107;
+  border: none;
+  border-radius: 0;
+  margin-right: -80px;
+  position: relative;
+  z-index: 3;
+}
+
+@media screen and (max-width: 768px) {
+  .science-heading {
+    font-size: 24px;
+  }
+
+  .science-description {
+    font-size: 14px;
+  }
+
+  .science-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .science-section .elementor-col-50 {
+    width: 100%;
+  }
+  
+  .elementor-element.elementor-element-science-image > .elementor-element-populated {
+    margin: 0;
+    padding: 30px 0;
+  }
+  
+  .science-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Arts Section */
+.arts-section {
+ 
+  background-color: #ffffff;
+  overflow: visible;
+  position: relative;
+  display: block;
+  width: 100%;
+}
+
+.arts-section .elementor-container {
+  overflow: visible;
+  position: relative;
+}
+
+.arts-heading {
+  font-family: "Poppins", sans-serif;
+  font-size: 36px;
+  font-weight: 500;
+  color: #2F9E52;
+  text-align: left;
+  margin: 0 0 25px 0;
+  padding: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.arts-description {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0 0 20px 0;
+  padding: 0;
+}
+
+.arts-note {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #333;
+  text-align: left;
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  font-style: italic;
+}
+
+/* Left Column - Green Background Card */
+.elementor-element.elementor-element-arts-image:not(.elementor-motion-effects-element-type-background) > .elementor-widget-wrap,
+.elementor-element.elementor-element-arts-image > .elementor-widget-wrap > .elementor-motion-effects-container > .elementor-motion-effects-layer {
+  background-color: #2F9E52;
+  position: relative;
+  z-index: 0;
+}
+
+.elementor-element.elementor-element-arts-image > .elementor-element-populated {
+  transition: background 0.3s, border 0.3s, border-radius 0.3s, box-shadow 0.3s;
+  margin: 0px 100px 0px -100px;
+  --e-column-margin-right: 100px;
+  --e-column-margin-left: -100px;
+  padding: 40px 0px 40px 0px;
+}
+
+.elementor-element.elementor-element-arts-image > .elementor-element-populated,
+.elementor-element.elementor-element-arts-image > .elementor-element-populated > .elementor-background-overlay,
+.elementor-element.elementor-element-arts-image > .elementor-background-slideshow {
+  border-radius: 0px 30px 30px 0px;
+}
+
+.elementor-element.elementor-element-arts-img-widget.elementor-widget-image {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  margin-left: 120px;
+  margin-top: 20px;
+}
+
+.elementor-element.elementor-element-arts-img-widget .elementor-widget-container {
+  position: relative;
+  z-index: 2;
+}
+
+.elementor-element.elementor-element-arts-img-widget img {
+  box-shadow: 0px 0px 10px 0px #2F9E52;
+  display: inline-block;
+  vertical-align: middle;
+  border: none;
+  border-radius: 0;
+  height: auto;
+  max-width: 100%;
+  position: relative;
+  z-index: 3;
+}
+
+.arts-image {
+  width: 450px;
+  height: 250px;
+  aspect-ratio: 450 / 250;
+  display: inline-block;
+  vertical-align: middle;
+  box-shadow: 0px 0px 10px 0px #2F9E52;
+  border: none;
+  border-radius: 0;
+  position: relative;
+  z-index: 3;
+}
+
+@media screen and (max-width: 768px) {
+  .arts-heading {
+    font-size: 24px;
+  }
+
+  .arts-description,
+  .arts-note {
+    font-size: 14px;
+  }
+
+  .arts-section .elementor-container {
+    flex-direction: column;
+  }
+
+  .arts-section .elementor-col-50 {
+    width: 100%;
+  }
+  
+  .elementor-element.elementor-element-arts-image > .elementor-element-populated {
+    margin: 0;
+    padding: 30px 0;
+  }
+  
+  .arts-image {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
+}
